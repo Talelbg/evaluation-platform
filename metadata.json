@@ -1,0 +1,5 @@
+{
+  "name": "Hackathon Evaluation Platform",
+  "description": "A dynamic platform for admins to manage hackathon projects, tracks, criteria, and judges. Judges can log in to evaluate assigned projects based on weighted criteria, with a real-time dashboard for admins to view scores.",
+  "requestFramePermissions": []
+}
